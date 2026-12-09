@@ -1,0 +1,18 @@
+:root {
+    /* Colores */
+    --color-Fondo-general: #0D121C;
+    --color-Tarjetas-testimonios: #1C2333;
+    --color-Pie-de-pagina: #1E293B;
+    --color-Botones-iconos-etiquetas: #D6F98A;
+    --color-Titulos-texto-principal: #FFFFFF;
+    --color-Texto-secundario: #8A93A6;
+    --color-Texto-sobre-fondo-lima: #0D121C;
+    --color-Campo-correo-invalido: #FF6B6B;
+
+    /* Tipografía */
+    --font-Tipo-letra: 'Inter', sans-serif;
+
+    /* Bordes redondeados */
+    --radius-Botones-inputs-etiquetas: 999px;
+    --radius-Tarjetas-imagenes: 24px;
+}
