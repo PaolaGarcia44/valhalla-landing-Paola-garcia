@@ -70,44 +70,58 @@
         </nav>
     </header>
     <main>
-        <!-- PORTADA-Inicio -->
-        <section class="hero/section">
-            <div class="hero-decoration" aria-hidden="true">
-                <div class="container hero-content">
-                    <div class="row justify-content-center text-center">
-                        <div class="col-lg-9">
-                            <h1>
-                                <span class="section-title">Soluciones inteligentes para hacer crecer
-                                </span> tu negocio en línea.
-                            </h1>
+      <!-- PORTADA-Inicio -->
+<section class="hero-section">
 
-                            <p class="description">Auditamos tu código, detectamos riesgos antes de que lleguen a
-                                producción y te<br>
-                                ayudamos a lanzar software confiable</p>
+    <div class="hero-decoration" aria-hidden="true"></div>
 
+    <div class="container hero-content">
+        <div class="row justify-content-center text-center">
 
-                            <form class="reservation-form" action="#faq" method="get">
+            <div class="col-lg-9">
 
-                                <div class="email-field">
-                                    <label for="reservation-email" class="visually-hidden">
-                                        Correo electrónico
-                                    </label>
-                                    <input type="email" id="reservation-email" name="email"
-                                        placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+                <h1>
+                    <span class="section-title">
+                        Soluciones inteligentes para hacer crecer
+                    </span>
+                    tu negocio en línea.
+                </h1>
 
-                                    <span class="error-message">
-                                        Ingresa un correo electrónico válido.
-                                    </span>
+                <p class="description">
+                    Auditamos tu código, detectamos riesgos antes de que lleguen a
+                    producción y te<br>
+                    ayudamos a lanzar software confiable
+                </p>
 
-                                    <button type="submit" class="btn-primary-custom">
-                                        Suscribirme
-                                    </button>
-                            </form>
-                        </div>
+                <form class="reservation-form" action="#faq" method="get">
+
+                    <div class="email-field">
+
+                        <label for="reservation-email" class="visually-hidden">
+                            Correo electrónico
+                        </label>
+
+                        <input type="email" id="reservation-email" name="email"
+                            placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+
+                        <span class="error-message">
+                            Ingresa un correo electrónico válido.
+                        </span>
+
+                        <button type="submit" class="btn-primary-custom">
+                            Suscribirme
+                        </button>
+
                     </div>
-                </div>
-        </section>
 
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
         <!-- Nosotros-->
 
 
@@ -140,8 +154,7 @@
 
                         <figure class="about-image">
 
-                            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
-                                alt="Personas trabajando en un espacio moderno de coworking" width="1000" height="700"
+                            <img src="assets/icons/img/PRIMERA_IMAGEN.jpeg" width="1000" height="700"
                                 loading="lazy">
 
                         </figure>
@@ -282,25 +295,33 @@
                 </div>
                 <div class="col-lg-6 newsletter-column">
 
-                    <h2 class="section-title">¿Cómo podemos ayudarte?</h2>
-                    <p class="section-description">Suscríbete a nuestro boletín y recibe novedades <br>
-                        sobre seguridad y buenas prácticas.</p>
+    <h2 class="section-title">¿Cómo podemos ayudarte?</h2>
 
-                    <form class="form" action="#faq" method="get">
+    <p class="section-description">
+        Suscríbete a nuestro boletín y recibe novedades <br>
+        sobre seguridad y buenas prácticas.
+    </p>
 
+    <form class="form" action="#faq" method="get">
 
-                        <label for="newsletter-email" class="visually-hidden">
-                            Correo electrónico
-                        </label>
+        <label for="newsletter-email" class="visually-hidden">
+            Correo electrónico
+        </label>
 
-                        <input type="email" id="newsletter-email" name="newsletter" placeholder="tucorreo@ejemplo.com"
-                            autocomplete="email" required>
+        <input type="email" id="newsletter-email" name="newsletter"
+            placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
 
-                        <span class="error-message">
-                            Ingresa un correo electrónico válido.
-                        </span>
+        <span class="error-message">
+            Ingresa un correo electrónico válido.
+        </span>
 
-                </div>
+        <button type="submit" class="btn-primary-custom">
+            Suscribirme
+        </button>
+
+    </form>
+
+</div>
 
                 <button type="submit" class="btn-primary-custom">
                     Suscribirme
@@ -329,9 +350,10 @@
                 <!-- Indicadores -->
                 <nav class="testimonial-indicators" aria-label="Navegación de opiniones">
 
-                    <a href="#testimonial-1" aria-label="Ver opinión de Laura"></a>
-                    <a href="#testimonial-2" aria-label="Ver opinión de Andrés"></a>
-                    <a href="#testimonial-3" aria-label="Ver opinión de Sofía"></a>
+                    <a href="#testimonial-1" aria-label="Ver opinión de Amelia_ortiz"></a>
+                    <a href="#testimonial-2" aria-label="Ver opinión de Jacobo"></a>
+                    <a href="#testimonial-3" aria-label="Ver opinión de Mariana"></a>
+                    <a href="#testimonial-3" aria-label="Ver opinión de Amelia_scott"></a>
 
                 </nav>
 
@@ -342,8 +364,12 @@
                         <figure>
                             <figcaption class="testimonial-author">
 
-                                <span class="avatar"></span>
+                                <span class="avatar">
+                                    <img src="assets/icons/img/AMELIA_ORTIZ.jpg" width="100" height="100"
+                                loading="lazy">
+                                </span>
                                 <span>
+                                     
                                     <strong>Amelia Ortiz</strong>
                                     <small>Gerente general</small>
                                 </span>
@@ -361,7 +387,8 @@
 
                             <figcaption class="testimonial-author">
 
-                                <span class="avatar"></span>
+                                <span class="avatar"><img src="assets/icons/img/JACOBO.jpg" width="100" height="100"
+                                loading="lazy"></span>
                                 <span>
                                     <strong>Jacobo Restrepo</strong>
                                     <small>CTO</small>
@@ -383,7 +410,8 @@
 
                             <figcaption class="testimonial-author">
 
-                                <span class="avatar"></span>
+                                <span class="avatar"><span class="avatar"><img src="assets/icons/img/MARIANA.jpg" width="100" height="100"
+                                loading="lazy"></span>
                                 <span>
                                     <strong>Mariana Quintero</strong>
                                     <small>Líder de producto</small>
@@ -405,7 +433,8 @@
 
                             <figcaption class="testimonial-author">
 
-                                <span class="avatar"></span>
+                                <span class="avatar"><img src="assets/icons/img/AMELIA_SCOTT.jpg" width="100" height="100"
+                                loading="lazy"></span>
                                 <span>
                                     <strong>Amelia Scott</strong>
                                     <small>Chief Manager</small>
