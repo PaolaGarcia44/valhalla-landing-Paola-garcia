@@ -11,8 +11,114 @@
 
     /* Tipografía */
     --font-Tipo-letra: 'Inter', sans-serif;
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
 
     /* Bordes redondeados */
     --radius-Botones-inputs-etiquetas: 999px;
     --radius-Tarjetas-imagenes: 24px;
 }
+
+
+body {
+    background-color:var(--color-Fondo-general);
+    color: var(--color-Titulos-texto-principal);
+    margin: 0;
+   font-family: var(--font-principal);
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.logo {
+    font-weight: var(--font-bold);
+    background: linear-gradient(
+        to right,
+        var(--color-Botones-iconos-etiquetas),
+        var(--color-Titulos-texto-principal)
+    );
+
+   /*  - background-clip: decide dónde se muestra el degradado.
+- color: transparent: oculta el color original de las letras.
+- -webkit-: mejora la compatibilidad con determinados navegadores. */
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+-------------------------------------------------------
+/* NAVBAR */
+
+.destacado {
+    background: linear-gradient(
+        to right,
+        var(--color-Botones-iconos-etiquetas),
+        var(--color-Titulos-texto-principal)
+        
+    );
+
+   /*  - background-clip: decide dónde se muestra el degradado.
+- color: transparent: oculta el color original de las letras.
+- -webkit-: mejora la compatibilidad con determinados navegadores. */
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+
+    display: inline-block;
+    padding-bottom: 5px;
+
+    font-weight: var(--font-semibold);
+}
+
+.menu {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+.menu a {
+    color: var(--color-Titulos-texto-principal);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.menu a:hover {
+    color: var(--color-Botones-iconos-etiquetas);
+}
+
+
+/* PORTADA */
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 9% 30px;
+    flex-wrap: wrap;
+}
+
+.contenido {
+    max-width: 480px;
+}
+
+.contenido h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+p {
+  font-weight: var(--font-regular);
+    }
+
